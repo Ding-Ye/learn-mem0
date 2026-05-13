@@ -1,0 +1,11 @@
+*.test
+*.out
+coverage.txt
+go.work.sum
+.idea/
+.vscode/
+.DS_Store
+web/node_modules/
+web/.next/
+web/out/
+.learn/
